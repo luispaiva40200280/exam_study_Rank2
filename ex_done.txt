@@ -1,0 +1,23 @@
+------ EX GUIDE ON GITBOOK ------
+level 1::
+	ex00: first_word:  	 {done}
+	ex01: fizz_buzz:  	 {done}
+	ex02: *ft_putstr; 	 {done}
+	ex07: rev_print:  	 {done}
+level 2 :
+	ex00: alpha_mirror   {done}
+	ex01: camel_to_snake {done}
+	ex02: do_op   	     {done}
+	ex03: *ft_atoi;   	 {done}
+	ex14: print_bits; 	 {done}
+level 3:: 
+	ex00: add_prime_sum; {}
+	ex01: epur_str;   	 {}
+	ex02: expand_str;    {}	 
+	ex03: ft_atoi_base;	 {}
+	ex04: ft_list_size;  {}
+	ex05: ft_range;   	 {done}
+	ex11: print_hex;  	 {done}
+level 4::
+	ex04:ft_list_foreach {done}
+	ex08: sort_in_tab    {done}
