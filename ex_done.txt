@@ -7,17 +7,21 @@ level 1::
 level 2 :
 	ex00: alpha_mirror   {done}
 	ex01: camel_to_snake {done}
-	ex02: do_op   	     {done}
+	ex02: do_op   	     {done }
 	ex03: *ft_atoi;   	 {done}
 	ex14: print_bits; 	 {done}
 level 3:: 
-	ex00: add_prime_sum; {}
-	ex01: epur_str;   	 {}
-	ex02: expand_str;    {}	 
-	ex03: ft_atoi_base;	 {}
-	ex04: ft_list_size;  {}
+	ex00: add_prime_sum; {done nedds more atenction }
+	ex01: epur_str;   	 {done}
+	ex02: expand_str;    {done}	 
+	ex03: ft_atoi_base;	 {done}
+	ex04: ft_list_size;  {done}
 	ex05: ft_range;   	 {done}
 	ex11: print_hex;  	 {done}
 level 4::
+	ex00: flood_fill{}
+	ex01: fprime{}
+	ex02: {}
+	ex03:ft_list_foreach {done}
 	ex04:ft_list_foreach {done}
 	ex08: sort_in_tab    {done}
