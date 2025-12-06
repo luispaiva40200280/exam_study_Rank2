@@ -17,11 +17,11 @@ level 2 :
 	ex01: camel_to_snake {done}
 	ex02: do_op   	     {done}
 	ex03: *ft_atoi;   	 {done}
-	ex04:
-	ex05:
-	ex06:
-	ex07:
-	ex08:
+	ex04: ft_strcmp      {done}
+	ex05: ft_strcspn     {done}
+	ex06: ft_strspn      {done}
+	ex07: ft_strdup      {done}
+	ex08: ft_strpbrk     {done}
 	ex09:
 	ex10:
 	ex14: print_bits; 	 {done}
