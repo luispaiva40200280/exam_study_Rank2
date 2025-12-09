@@ -22,8 +22,11 @@ level 2 :
 	ex06: ft_strspn      {done}
 	ex07: ft_strdup      {done}
 	ex08: ft_strpbrk     {done}
-	ex09:
-	ex10:
+	ex09: ft_strrev 	 {done} 
+	ex10: inter			 {done} 
+	ex11: last_word 	 {done} 
+	ex12: ft_is_power	{done} 
+	ex13: max 	 {done} 
 	ex14: print_bits; 	 {done}
 level 3:: 
 	ex00: add_prime_sum; {done nedds more atenction }
