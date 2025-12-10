@@ -11,7 +11,7 @@ level 1::
 	ex08: root_13   	 {done}
 	ex09: rotone  	 {done}
 	ex10: search_and_replace {done}
-	ex11: ustr	 {}
+	ex11: ustr	 {ulstr}
 level 2 :
 	ex00: alpha_mirror   {done}
 	ex01: camel_to_snake {done}
@@ -25,9 +25,15 @@ level 2 :
 	ex09: ft_strrev 	 {done} 
 	ex10: inter			 {done} 
 	ex11: last_word 	 {done} 
-	ex12: ft_is_power	{done} 
-	ex13: max 	 {done} 
+	ex12: ft_is_power	 {done} 
+	ex13: max 	 		 {done} 
 	ex14: print_bits; 	 {done}
+	ex15: print_bits; 	 {done}
+	ex16: reverse_bits;	 {done}
+	ex17: wdmatch;	 	 {done}
+	ex18: swap_bits;	 {done}
+	ex18: union;	 	 {done}
+	ex18: snake_to_camel;{done}
 level 3:: 
 	ex00: add_prime_sum; {done nedds more atenction }
 	ex01: epur_str;   	 {done}
@@ -35,6 +41,8 @@ level 3::
 	ex03: ft_atoi_base;	 {done}
 	ex04: ft_list_size;  {done}
 	ex05: ft_range;   	 {done}
+	ex06: ft_rrange;   	 {done}
+	ex06: hidenp;   	 {}
 	ex11: print_hex;  	 {done}
 level 4::
 	ex00: flood_fill{}
