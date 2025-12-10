@@ -1,3 +1,4 @@
+
 #include <stdlib.h>
 #include <stdio.h>
 #include <unistd.h>
@@ -9,32 +10,36 @@
     else 
         len = end - star
 */
+
 int *ft_range(int start, int end)
 {
     int len = (end - start) < 0 ? ((end - start) * -1 ) + 1: (end - start) + 1 ; // ** 
-	int *nbrs = malloc(len * sizeof(int));
+	int *nbrs = (int *)malloc(len * sizeof(int));
     
 	int i = 0;
-	while (i++ < len)
+	while (i < len)
     {
-        if (end > start)
-		        nbrs[i] = start++;
-        else if (end < start)  
-		        nbrs[i] = end--;
-    }
+        if (end >= start)
+			nbrs[i] = start++;
+        else if (start >= end)
+			nbrs[i] = start--;
+		i++;
+	}
 	return (nbrs);
 }
+ 
 
 int main(void)
 {
-	int start = 0;
-	int end = 10;
+	int start = 10;
+	int end = 3;
 	int *arr = ft_range(start, end);
-    int len = (end - start) < 0 ? (end - start) * -1 : (end - start) ; // ** 
+    int len = (end - start) < 0 ? ((end - start) * -1 ) + 1: (end - start) + 1; // ** 
 	int i = 0;
-	while(i++ < len)
-		printf("%d",arr[i]);
+	while(i < len)
+		printf("%d  ",arr[i++]);
 	printf("\n");
 	free(arr);
 	return 0;
 }
+
