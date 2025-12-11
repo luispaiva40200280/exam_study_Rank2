@@ -1,5 +1,5 @@
 ------ EX GUIDE ON GITBOOK ------
-level 1::
+level 1:: // All Done
 	ex00: first_word  	 {done}
 	ex01: fizz_buzz  	 {done}
 	ex02: *ft_putstr 	 {done}
@@ -12,7 +12,7 @@ level 1::
 	ex09: rotone  	 {done}
 	ex10: search_and_replace {done}
 	ex11: ustr	 {ulstr}
-level 2 :
+level 2 : // All Done
 	ex00: alpha_mirror   {done}
 	ex01: camel_to_snake {done}
 	ex02: do_op   	     {done}
@@ -34,7 +34,7 @@ level 2 :
 	ex18: swap_bits;	 {done}
 	ex18: union;	 	 {done}
 	ex18: snake_to_camel;{done}
-level 3:: 
+level 3:: // All done
 	ex00: add_prime_sum; {done nedds more atenction }
 	ex01: epur_str;   	 {done}
 	ex02: expand_str;    {done}	 
